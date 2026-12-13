@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hammer-mcp-ultimate",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Build and inspect Garry's Mod maps in the local Windows Hammer editor.",
   "author": { "name": "Contextary", "url": "https://contextary.dev" },
   "homepage": "https://contextary.dev",

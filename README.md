@@ -45,6 +45,10 @@ If MCP cannot connect before setup, download and extract the marketplace ZIP and
 
 Try: **“Review my open map for leaks, blocked routes and missing content. Do not edit or compile anything. Show the three most important findings and the evidence for each.”**
 
+## MCPB for desktop clients
+
+The [Windows MCPB release asset](https://github.com/Contextary/Hammer-MCP-Plugins/releases/latest) packages a dependency-free Node stdio bridge, verified full-app setup helpers, logo and notices for compatible desktop hosts. Install the full Hammer MCP Ultimate application before enabling the MCPB connection; connecting never runs an installer. This format is separate from the Agent Plugin skills. See [MCPB setup and requirements](docs/mcpb.md).
+
 ## Supported execution
 
 - Local Windows ChatGPT Work/Codex, Codex CLI and Claude Code, on the PC running the supported editor.
@@ -59,10 +63,10 @@ These are installable **repository marketplaces**, not claims of acceptance into
 Each plugin release provides a standalone plugin ZIP, an extract-and-use marketplace ZIP, a press kit and a `SHA256SUMS.txt` file. Download through this repository's HTTPS [release page](https://github.com/Contextary/Hammer-MCP-Plugins/releases), then compare the archive's SHA-256 with the published checksum before extracting it:
 
 ```powershell
-Get-FileHash .\hammer-mcp-ultimate-plugin-v0.2.0-marketplace.zip -Algorithm SHA256
+Get-FileHash .\hammer-mcp-ultimate-plugin-v0.3.0-marketplace.zip -Algorithm SHA256
 ```
 
-Plugin versions are independent of Windows application versions. Plugin v0.2.0 does not mean the desktop app is v0.2.0.
+Plugin versions are independent of Windows application versions. Plugin v0.3.0 does not mean the desktop app is v0.3.0.
 
 ## Feedback and licensing
 

@@ -7,6 +7,14 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Validate distribution without installation
         shell: powershell
         run: '& ./scripts/validate.ps1'
+      - name: Test stdio bridge without installing or starting the product
+        run: node --test tests/bridge.test.cjs
+      - name: Build Windows MCPB and registry metadata
+        shell: powershell
+        run: '& ./scripts/build-mcpb.ps1'

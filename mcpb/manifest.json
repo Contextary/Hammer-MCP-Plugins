@@ -1,0 +1,24 @@
+{
+  "manifest_version": "0.3",
+  "name": "hammer-mcp-ultimate",
+  "display_name": "Hammer MCP Ultimate",
+  "version": "0.3.0",
+  "description": "Local Windows tools for Garry's Mod Hammer and Hammer++ map inspection and controlled editing.",
+  "long_description": "Connects to the full Hammer MCP Ultimate application installed on this Windows PC. Install the full application first using the bundled scripts/setup.ps1 helper or the official Windows installer, then enable this bundle. Setup verifies the installer and preserves sign-in and licensing. An active trial or license is required for mapping tools. This bundle never silently installs or upgrades software on a tool connection. It does not expose a hosted endpoint or connect cloud chats to localhost.",
+  "author": { "name": "Contextary", "url": "https://contextary.dev" },
+  "repository": { "type": "git", "url": "https://github.com/Contextary/Hammer-MCP-Plugins" },
+  "homepage": "https://contextary.dev",
+  "documentation": "https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md",
+  "support": "https://github.com/Contextary/Hammer-MCP-Plugins/issues",
+  "icon": "assets/logo.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.cjs",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/server/index.cjs"] }
+  },
+  "tools_generated": true,
+  "keywords": ["garrys-mod", "gmod", "hammer", "hammerplusplus", "level-design", "mapping", "windows"],
+  "license": "LicenseRef-Proprietary",
+  "privacy_policies": ["https://contextary.dev/?view=privacy"],
+  "compatibility": { "platforms": ["win32"], "runtimes": { "node": ">=20.0.0" } }
+}
