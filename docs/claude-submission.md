@@ -1,5 +1,7 @@
 # Claude directory submission packet
 
+**Current outcome, 2026-12-13:** the instruction-only **Hammer Mapping Guide by Contextary v0.1.4** (`52c2399`) is **approved, not published**. The portal explicitly offers publication. The full local MCP integration below is a different package and still requires a Verified organization.
+
 **Plugin:** Hammer MCP Ultimate
 
 **Repository:** https://github.com/Contextary/Hammer-MCP-Plugins
@@ -31,3 +33,5 @@ Submitted on 2026-12-13 after the owner explicitly approved the Directory Terms 
 The first security scan passed, but the automatic directory policy check refused the initial name because the maker was not clear. Version 0.1.1 explicitly uses **Hammer Mapping Guide by Contextary** as its display name, following the review's instruction to include the author. The package ID and installation command remain `hammer-mapping-guide`; the ID is descriptive and is not the brand alone.
 
 The portal fetched v0.1.1 at `e80d293`, marked the earlier naming finding fixed and passed the security scan. Its directory policy check then refused the optional image with "Images or fonts that can't be checked". Version 0.1.2 removes the optional PNG and its portable-manifest references; the companion now contains only text files. The full MCP integration and Cline submission logo are separate and unchanged. Directory acceptance still requires a successful policy result.
+
+Subsequent policy checks flagged installation wording and web addresses. Version 0.1.3 removed installation guidance and desktop-only dependency listings from the companion, retaining its two skills and the required MIT/copyright notices. Version 0.1.4 also removed optional manifest URLs. The portal then approved v0.1.4 at `52c2399`; nothing has been published. An appeal was drafted but not sent because approval resolved the refusal. Instructions and product links remain in the parent marketplace README, outside the instruction-only package.
