@@ -34,3 +34,24 @@ Add only this server entry under the existing `mcpServers` object. Replace the i
 When the full application already exists, adding the configuration and letting Cline start the server is enough to test the connection. Do not run installation/upgrade commands to obtain an acceptance result. Use Cline's MCP tools to call `account_status`. A transport connection and a returned account response prove that call only; they do not prove an active entitlement, an attached editor or a successful map edit. Follow host approvals and do not print account details or other servers' credentials in the test report.
 
 Reference: [Cline's official MCP documentation](https://docs.cline.bot/mcp/mcp-overview).
+
+### Cline reports "Connection closed" with the PowerShell launcher
+
+Some Cline Windows environments close the PowerShell process before the MCP handshake. If the full official application is already installed, configure its installed native CLI directly instead. This uses a component of the **full installation**; do not download or copy a standalone CLI, reinstall the application or relax execution policy to fix this connection.
+
+Locate the full application's registered `InstallLocation` under the Windows uninstall key `{B6F1E0C4-7A2D-4C39-9E55-2D8A1F6C3B71}_is1` (current user or local machine). Check that the desktop app and required native components exist as described in `plugins/hammer-mcp-ultimate/scripts/install-location.ps1`. Use that location, not an executable found by an unrelated PATH search. A typical per-user configuration is shown below; replace `YOUR_USER` with the actual installation path. JSON does not expand environment variables.
+
+```json
+{
+  "mcpServers": {
+    "hammer": {
+      "command": "C:/Users/YOUR_USER/AppData/Local/Programs/Hammer MCP Ultimate/hammer-mcp-cli.exe",
+      "args": ["--stdio", "--auto"],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
+Replace only the Hammer entry's `command` and `args`, retaining other servers and approval settings. Retry the connection in Cline and call `account_status`. The native launch passed a separate handshake test with Cline's restricted environment variable set; that test alone is not the required Cline agent-guided acceptance test. If Cline still fails, report the error without account data and leave the marketplace test unchecked.

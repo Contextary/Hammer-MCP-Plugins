@@ -20,4 +20,8 @@
 
 **Validation:** See [acceptance checks](acceptance.md) for what was actually tested and what remains unverified. No directory acceptance is claimed by this packet.
 
-**Portal:** https://claude.ai/directory/manage. The portal required an authenticated Claude account when checked on 2026-12-13. A signed-in, eligible account is required to complete the form and review any developer terms.
+**Portal check, 2026-12-13:** the signed-in submission validator blocks the full plugin because local MCP servers and executable files require a Verified organization. Additional scan findings require review even after verification. The repository marketplace remains available; this is not curated-directory acceptance.
+
+## Separate instruction-only companion
+
+**Hammer Mapping Guide**, path `plugins/hammer-mapping-guide`, supplies two real skills for reviewing user-supplied mapping material and compile logs. It declares no MCP servers, hooks or executable commands and does not provide editor access. Its source passed all seven portal checks with warnings at commit `45eea78`; a draft was saved. Its privacy disclosure describes the instruction-only scope, separate from the commercial desktop application. Submission and directory acceptance must be reported separately.

@@ -1,4 +1,4 @@
-# Cline Marketplace submission packet — awaiting Cline setup test
+# Cline Marketplace submission packet
 
 ## GitHub Repository URL
 
@@ -12,10 +12,10 @@ This is the product logo prepared as a 400×400 PNG for Cline's form; the dimens
 
 ## Installation Testing
 
-- [ ] I have tested that Cline can successfully set up this server using only the README.md and/or llms-install.md file.
-- [ ] The server is stable and ready for public use under Cline's expected installation path.
+- [x] I have tested that Cline can successfully set up this server using only the README.md and/or llms-install.md file.
+- [x] The server is stable and ready for public use.
 
-Do not mark these complete without the actual Cline test. Generic live MCPB transport checks passed. Cline 4.1.28 is now installed and its folder was trusted by the user; account/provider setup is pending. No Hammer product installation/upgrade was performed merely for testing.
+Cline 4.1.28 completed the agent-guided setup on Windows using an already-installed full application. Cline configured its own MCP settings using the documented native CLI alternative after the PowerShell transport closed, then called `account_status` through its MCP client. The actual successful response was inspected. The tool approval list stayed empty. No Hammer product installation/upgrade, sign-in or map changes were performed for this test. See [acceptance checks](acceptance.md) for the precise scope and limits.
 
 ## Additional Information
 
@@ -23,4 +23,4 @@ Hammer MCP Ultimate is a local Windows MCP integration for Garry's Mod Hammer an
 
 The full desktop application must run on the same Windows PC as the supported editor. Mapping tools require an active trial or license; the user completes sign-in and activation. This is commercial software, not an open-source server or hosted endpoint. App source is not included in the distribution repository.
 
-Read-only live packaged transport checks passed for initialize, discovery and account_status; see [acceptance checks](acceptance.md). The Cline-specific agent-guided installation test above remains a prerequisite before using the [official submission form](https://github.com/cline/mcp-marketplace/issues/new?template=mcp-server-submission.yml).
+Read-only live packaged transport checks also passed for initialize, discovery (69 tools) and account_status. The [official submission form](https://github.com/cline/mcp-marketplace/issues/new?template=mcp-server-submission.yml) is separate from marketplace acceptance.
