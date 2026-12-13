@@ -4,6 +4,13 @@ const assert = require('node:assert/strict');
 const { EventEmitter } = require('node:events');
 const { launch } = require('../mcpb/server/index.cjs');
 
+test('Cline submission icon is a real 400 by 400 PNG', () => {
+  const bytes = require('node:fs').readFileSync(require('node:path').join(__dirname, '../assets/cline-icon-400.png'));
+  assert.deepEqual(bytes.subarray(0, 8), Buffer.from([137,80,78,71,13,10,26,10]));
+  assert.equal(bytes.readUInt32BE(16), 400);
+  assert.equal(bytes.readUInt32BE(20), 400);
+});
+
 test('unsupported platforms fail without spawning or writing protocol stdout', () => {
   let exit;
   let message = '';

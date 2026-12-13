@@ -6,14 +6,16 @@ https://github.com/Contextary/Hammer-MCP-Plugins
 
 ## Logo Image
 
-The repository includes the product logo at `plugins/hammer-mcp-ultimate/assets/logo.png`. Prepare/verify the required 400×400 PNG for Cline's form before submission. The MCPB uses the existing product asset; that alone is not evidence that the Cline-specific image requirement is met.
+https://raw.githubusercontent.com/Contextary/Hammer-MCP-Plugins/main/assets/cline-icon-400.png
+
+This is the product logo prepared as a 400×400 PNG for Cline's form; the dimensions were verified locally.
 
 ## Installation Testing
 
 - [ ] I have tested that Cline can successfully set up this server using only the README.md and/or llms-install.md file.
 - [ ] The server is stable and ready for public use under Cline's expected installation path.
 
-Do not mark these complete without the actual Cline test. Generic live MCPB transport checks passed, but Cline was not installed in the inspected VS Code profile. No product installation/upgrade was performed merely for testing.
+Do not mark these complete without the actual Cline test. Generic live MCPB transport checks passed. Cline 4.1.28 is now installed and its folder was trusted by the user; account/provider setup is pending. No Hammer product installation/upgrade was performed merely for testing.
 
 ## Additional Information
 

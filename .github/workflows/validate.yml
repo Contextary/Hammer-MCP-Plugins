@@ -18,3 +18,10 @@ jobs:
       - name: Build Windows MCPB and registry metadata
         shell: powershell
         run: '& ./scripts/build-mcpb.ps1'
+      - name: Validate the packaged MCPB using the official tool
+        shell: powershell
+        run: |
+          $bundle = Get-ChildItem out -Filter '*.mcpb' | Select-Object -First 1
+          Expand-Archive -LiteralPath $bundle.FullName -DestinationPath out/mcpb-validation
+          npm exec --yes --package=@anthropic-ai/mcpb@2.1.2 -- mcpb validate out/mcpb-validation/manifest.json
+          if ($LASTEXITCODE -ne 0) { throw 'Packaged MCPB validation failed' }

@@ -4,7 +4,7 @@
 
 Connect local AI assistants to **Garry's Mod Hammer and Hammer++ on Windows**. Inspect maps, review routes and clearance, diagnose compile problems, and make controlled edits with backups and approvals.
 
-[Product and account](https://contextary.dev) · [Plugin downloads](https://github.com/Contextary/Hammer-MCP-Plugins/releases) · [Full Windows application](https://github.com/Contextary/Hammer-MCP-Ultimate-Download/releases) · [Installation guide](INSTALL.md)
+[Product and account](https://contextary.dev) · [Plugin downloads](https://github.com/Contextary/Hammer-MCP-Plugins/releases) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Contextary%2Fhammer-mcp-ultimate) · [Full Windows application](https://github.com/Contextary/Hammer-MCP-Ultimate-Download/releases) · [Installation guide](INSTALL.md)
 
 This is the public distribution repository for Contextary's plugin packages, marketplace catalogs and setup helpers. The application/server source is not included. **Commercial software: mapping tools require an active Hammer MCP Ultimate trial or license.**
 
@@ -56,7 +56,7 @@ The [Windows MCPB release asset](https://github.com/Contextary/Hammer-MCP-Plugin
 - The plugin uses the installed CLI over stdio. The app also offers authenticated HTTP configuration for supported clients.
 - Cloud/web/mobile execution cannot launch or access your local editor through this package. Opening a cloud chat in a desktop app does not make it local.
 
-These are installable **repository marketplaces**, not claims of acceptance into OpenAI's or Anthropic's curated directories. Third-party listings and official MCP Registry publication are separate steps. See [directory information](docs/directory-listing.md).
+These are installable **repository marketplaces**, not claims of acceptance into OpenAI's or Anthropic's curated directories. The Windows MCPB is separately published in the official MCP Registry as `io.github.Contextary/hammer-mcp-ultimate`. See [directory information](docs/directory-listing.md) for precise submission status.
 
 ## Downloads and verification
 
