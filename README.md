@@ -26,6 +26,14 @@ claude plugin install hammer-mcp-ultimate@contextary-hammer
 
 Start a new local session and invoke `/hammer-mcp-ultimate:hammer-setup`. This package configures Claude Code, not Claude Desktop.
 
+## Cline
+
+Use [the Cline-specific installation guidance](llms-install.md#cline-specific-configuration) to add the documented local launcher to **Cline's** active `cline_mcp_settings.json`, preserving other servers and approvals. Do not put that entry in VS Code's own MCP settings. Reuse an existing full application, reconnect the server and verify `account_status` from Cline before claiming success.
+
+## Instruction-only mapping companion
+
+**Hammer Mapping Guide** is a separate skills-only plugin for reviewing mapping material and compile logs supplied in chat. It does not install or connect the local editor tools. Install `hammer-mapping-guide@contextary-hammer` from this repository marketplace; see its [README](plugins/hammer-mapping-guide/README.md). Curated-directory review is separate from repository availability.
+
 ## What setup does
 
 The setup skill checks your local installation first. When installation is requested, it downloads and silently installs the **full Windows application**: desktop app, CLI, native components and bundled runtimes. It validates the official release identity, file size and GitHub SHA-256 digest before running the installer, and verifies the registered version afterward. Existing installations, settings and credentials are preserved.

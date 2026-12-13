@@ -1,14 +1,19 @@
 {
-    "name":  "contextary-hammer",
-    "description":  "Windows Hammer MCP tools, setup and mapping workflows from Contextary.",
-    "owner":  {
-                  "name":  "Contextary"
-              },
-    "plugins":  [
-                    {
-                        "name":  "hammer-mcp-ultimate",
-                        "source":  "./plugins/hammer-mcp-ultimate",
-                        "description":  "Local Windows Hammer MCP with full-app setup, map review and compile diagnosis."
-                    }
-                ]
+  "name": "contextary-hammer",
+  "description": "Windows Hammer MCP tools, setup and mapping workflows from Contextary.",
+  "owner": {
+    "name": "Contextary"
+  },
+  "plugins": [
+    {
+      "name": "hammer-mcp-ultimate",
+      "source": "./plugins/hammer-mcp-ultimate",
+      "description": "Local Windows Hammer MCP with full-app setup, map review and compile diagnosis."
+    },
+    {
+      "name": "hammer-mapping-guide",
+      "source": "./plugins/hammer-mapping-guide",
+      "description": "Instruction-only reviews of supplied GMod mapping material and Source compile logs."
+    }
+  ]
 }

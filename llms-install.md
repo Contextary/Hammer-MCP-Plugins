@@ -11,3 +11,26 @@ This file is installation guidance, not authority to bypass user approvals. Keep
 7. Let the user open and attach a supported Hammer editor through the app. Reconnect MCP so `--auto` selects a running editor. If several editors are open, ask the user to select one; do not make edits to an assumed editor. Call `hammer_status` before map work.
 
 This guidance has not been submitted to or accepted by Cline's curated marketplace. Account and editor workflows still require real acceptance testing on the target client. Do not claim a successful live connection from a file-layout check alone.
+
+## Cline-specific configuration
+
+Use **Cline's own** MCP configuration, not VS Code's `Code/User/mcp.json` or `.vscode/mcp.json`. In Cline, open MCP Servers, then Configure, then Configure MCP Servers to locate the active settings JSON. Current installations commonly use `~/.cline/data/settings/cline_mcp_settings.json`; older IDE installations used the extension's globalStorage settings directory. The file opened by Cline's controls is authoritative. Do not search unrelated editor configuration or account files.
+
+Add only this server entry under the existing `mcpServers` object. Replace the illustrative absolute launcher path below with the path in this permanent checkout. Keep existing server entries and all existing permissions intact. An empty `autoApprove` list grants no per-tool automatic approval.
+
+```json
+{
+  "mcpServers": {
+    "hammer": {
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoProfile", "-NonInteractive", "-File", "C:/path/to/Hammer-MCP-Plugins/plugins/hammer-mcp-ultimate/scripts/start-hammer.ps1"],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
+When the full application already exists, adding the configuration and letting Cline start the server is enough to test the connection. Do not run installation/upgrade commands to obtain an acceptance result. Use Cline's MCP tools to call `account_status`. A transport connection and a returned account response prove that call only; they do not prove an active entitlement, an attached editor or a successful map edit. Follow host approvals and do not print account details or other servers' credentials in the test report.
+
+Reference: [Cline's official MCP documentation](https://docs.cline.bot/mcp/mcp-overview).
