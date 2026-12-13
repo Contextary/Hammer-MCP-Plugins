@@ -2,6 +2,8 @@
 
 Package: **Hammer Guide by Contextary**, ID contextary-hammer-guide, version 0.1.0.
 
+[Download the upload ZIP and SHA-256](https://github.com/Contextary/Hammer-MCP-Plugins/releases/tag/openai-guide-v0.1.0). This release is an upload artifact, not an OpenAI Directory approval.
+
 The separate plugins/contextary-hammer-guide directory provides a portable root manifest, two skills, the publisher's logo, privacy/support/terms links, and positive/negative reviewer scenarios. It contains no MCP server, hooks, scripts or local executor requirement. The published Claude package remains unchanged; its approval does not transfer to OpenAI.
 
 Build the upload ZIP with:
