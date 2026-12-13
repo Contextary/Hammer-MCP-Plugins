@@ -8,11 +8,18 @@ Checked 2026-12-13. Publisher: **Contextary**. Review contact: **inbox@contextar
 - **MCPSERVER.CC:** **Hammer MCP Ultimate by Contextary**. Confirmation: “Submission received. Thank you — we will review it shortly.” Supplied the public repository, local Windows transport, supported Hammer editors, commercial/full-app requirements and review contact. No listing URL supplied yet.
 - **Cline:** [issue #4792](https://github.com/cline/mcp-marketplace/issues/4792) remains open. Latest check found one comment, our existing review evidence, and no maintainer reply. No duplicate issue or repeated follow-up posted.
 
+## GitHub submissions to lists with commercial entries
+
+- **Collabnix:** [PR #657](https://github.com/collabnix/awesome-mcp-lists/pull/657), open as a **draft**. Adds one row, number 34, at the end of the first Development Tools table. The [existing table](https://github.com/collabnix/awesome-mcp-lists#development-tools) already lists **Zeptap**, a paid local Mac app with a first-hour trial, and other commercial services. The [contribution rules](https://github.com/collabnix/awesome-mcp-lists/blob/main/CONTRIBUTING.md) allow a documented install path and do not require Docker. Hammer's row and PR explicitly disclose Windows, the complete proprietary application, user sign-in and the trial/license requirement. CLI submission and a one-row comparison were verified; no checks were reported at the first check. Inclusion is not approved.
+- **TensorBlock:** [server listing request #9559](https://github.com/TensorBlock/awesome-mcp-servers/issues/9559), **open**. Followed its Add MCP server template; requested Gaming because the form's category choices omit Gaming. The [Gaming category](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/gaming.md) already lists **ZeroMind** and **Sudokumax** as proprietary hosted services. The request accurately distinguishes Hammer's local stdio transport from product account/licensing, links the full-app setup and acceptance evidence, and asks for consideration under Contextary. No maintainer response or automated PR was present at the first check.
+
+Both were created with the authenticated GitHub CLI after searching for duplicate names/URLs and reading the current contribution instructions. No payment, license bypass or proprietary application source publication was involved. Review contact: `inbox@contextary.dev`.
+
 ## Prepared community-list contribution
 
 The [Contextary fork branch](https://github.com/Contextary/awesome-mcp-servers/tree/codex/add-hammer-mcp-ultimate) contains one Gaming entry. [Compare the change](https://github.com/appcypher/awesome-mcp-servers/compare/main...Contextary:awesome-mcp-servers:codex/add-hammer-mcp-ultimate).
 
-PR creation failed: the GitHub connector returned permission denied, the authenticated CLI's GraphQL request denied CreatePullRequest, and the REST request returned 404. **No PR exists.** The branch and text are ready; an account with permission must open it. Start as a draft for final review, then mark ready when approved for maintainer review. Do not call this an accepted directory listing.
+PR creation previously failed: the GitHub connector returned permission denied, the authenticated CLI's GraphQL request denied CreatePullRequest, and the REST request returned 404. Follow-up repository metadata now confirms that **appcypher/awesome-mcp-servers is archived**, with issues disabled. **No PR exists.** The fork branch is retained as prepared material, but this is no longer an active submission target; do not retry unless the upstream repository reopens. The failed request was not evidence that the CLI generally cannot create PRs.
 
 Target: `appcypher/awesome-mcp-servers`, base `main`, head `Contextary:codex/add-hammer-mcp-ultimate`.
 

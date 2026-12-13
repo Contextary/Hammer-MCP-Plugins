@@ -25,6 +25,8 @@ This is the public distribution repository for Contextary's plugin packages, mar
 
 **New directory submissions:** MCPServers.org and MCPSERVER.CC have confirmed receipt for review under **Contextary**. Cline remains awaiting maintainers. These are pending submissions; public listing links will be added after approval. [Directory status and next steps](docs/community-submissions.md).
 
+**Community lists with commercial entries:** [Collabnix PR #657](https://github.com/collabnix/awesome-mcp-lists/pull/657) is an open draft; [TensorBlock request #9559](https://github.com/TensorBlock/awesome-mcp-servers/issues/9559) is open. Both disclose the full commercial application and trial/license requirements. Neither is an approved listing.
+
 **Choose your AI client.** Full MCP connections provide map inspection, brush/entity editing, route and clearance checks, content discovery, and compile diagnostics, with backups and approvals. The local plugin adds four guided workflows: full-app setup, mapping, read-only review and compile-log diagnosis.
 
 | Integration | Features | Setup & availability |
