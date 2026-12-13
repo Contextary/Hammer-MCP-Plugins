@@ -17,6 +17,8 @@ This is the public distribution repository for Contextary's plugin packages, mar
   <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md"><img src="https://img.shields.io/badge/MCPB-Windows%20bundle-0078d6" alt="Windows MCPB desktop bundle"></a>
   <a href="https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory"><img src="https://img.shields.io/badge/Claude%20skills-published-22c55e" alt="Claude skills guide published"></a>
   <a href="https://github.com/cline/mcp-marketplace/issues/4792"><img src="https://img.shields.io/badge/Cline%20Marketplace-submitted-eab308" alt="Cline Marketplace submission pending"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Gemini"><img src="https://img.shields.io/badge/Gemini%20CLI-extension%20available-4285f4" alt="Gemini CLI extension available"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/openai-guide.md"><img src="https://img.shields.io/badge/OpenAI%20guide-package%20ready-eab308" alt="OpenAI skills guide package ready, not directory approved"></a>
 </p>
 
 ## Integrations & marketplaces
@@ -32,7 +34,8 @@ This is the public distribution repository for Contextary's plugin packages, mar
 | **Claude Desktop / compatible MCPB hosts** | Packaged Node stdio bridge and setup helpers; connects to the already-installed full Windows app. | [Windows MCPB instructions](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md) · [Download v0.3.0](https://github.com/Contextary/Hammer-MCP-Plugins/releases/tag/v0.3.0). |
 | **Hammer Mapping Guide by Contextary** | Two instruction-only skills: review supplied mapping material and explain supplied compile logs. No live editor access. | [Install from the Claude Directory](https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory) · [Repository marketplace](https://github.com/Contextary/Hammer-MCP-Plugins#instruction-only-mapping-companion). **v0.1.4 live**. |
 | **Cursor · VS Code / Copilot · Windsurf · OpenCode** | Direct MCP tool access through app-generated local HTTP configuration. Plugin skills are a separate package. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
-| **Gemini CLI · Antigravity** | App-provided local HTTP configuration for direct MCP tools. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
+| **Gemini CLI extension** | Native local stdio bridge, four skills and verified full-app setup. | [Install the Contextary extension](https://github.com/Contextary/Hammer-MCP-Gemini) · [Windows release](https://github.com/Contextary/Hammer-MCP-Gemini/releases/tag/v0.1.0). Gallery discovery requested; listing not yet confirmed. |
+| **Antigravity** | App-provided local HTTP configuration for direct MCP tools. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
 | **Other local MCP clients** | Standard stdio or authenticated Streamable HTTP; use the installed server and app-generated settings. | [Connection guide](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/INSTALL.md). |
 
 **Find the packages:** [Plugin marketplace & source](https://github.com/Contextary/Hammer-MCP-Plugins) · [Plugin downloads](https://github.com/Contextary/Hammer-MCP-Plugins/releases) · [Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Contextary%2Fhammer-mcp-ultimate) · [Windows application](https://github.com/Contextary/Hammer-MCP-Ultimate-Download/releases/latest) · [Tool catalog](https://contextary.dev/?view=tools).
@@ -50,12 +53,26 @@ Start a new **local Windows** session and run the **hammer-setup** onboarding sk
 
 ## Install with Claude Code
 
+For the new Gemini CLI extension, see [Gemini setup](#install-with-gemini-cli). For the separate instruction-only OpenAI package, see [OpenAI guide submission](docs/openai-guide.md); it is prepared, not directory approved.
+
 ```powershell
 claude plugin marketplace add Contextary/Hammer-MCP-Plugins
 claude plugin install hammer-mcp-ultimate@contextary-hammer
 ```
 
 Start a new local session and invoke `/hammer-mcp-ultimate:hammer-setup`. This package configures Claude Code, not Claude Desktop.
+
+## Install with Gemini CLI
+
+```text
+gemini extensions install https://github.com/Contextary/Hammer-MCP-Gemini
+```
+
+Restart the session and ask Gemini to use **hammer-setup**. The dedicated Windows extension supplies the native MCP bridge and four skills. Its [complete release archive](https://github.com/Contextary/Hammer-MCP-Gemini/releases/tag/v0.1.0) is independent of the MCPB/plugin ZIPs here. [Validation and gallery-discovery status](docs/gemini.md).
+
+## OpenAI skills-only guide
+
+The separate **Hammer Guide by Contextary** package reviews supplied material without a live editor connection. It is available for local repository installation as `contextary-hammer-guide@contextary-hammer`. An upload ZIP with publisher metadata, icons, privacy information and reviewer scenarios is prepared for the OpenAI portal; identity verification, review and publication are still required. [Submission package details](docs/openai-guide.md).
 
 ## Cline
 

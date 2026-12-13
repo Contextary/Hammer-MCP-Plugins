@@ -1,0 +1,13 @@
+{
+  "name": "hammer-mcp-ultimate",
+  "version": "0.1.0",
+  "description": "Local Windows Garry's Mod Hammer MCP tools, verified full-app setup and mapping workflows by Contextary.",
+  "mcpServers": {
+    "hammer": {
+      "command": "node",
+      "args": ["${extensionPath}/server/gemini-stdio.cjs"],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

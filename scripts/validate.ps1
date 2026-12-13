@@ -32,3 +32,20 @@ foreach ($file in Get-ChildItem -LiteralPath $guideRoot -Recurse -File -Force) {
 }
 if ($guide.PSObject.Properties.Name -contains 'mcpServers' -or $guide.PSObject.Properties.Name -contains 'hooks') { throw 'Instruction-only guide must not declare servers/hooks.' }
 Write-Host 'Validated the instruction-only Hammer Mapping Guide companion.'
+
+$gemini = Get-Content (Join-Path $repoRoot 'gemini-extension.json') -Raw | ConvertFrom-Json
+if ($gemini.name -cne 'hammer-mcp-ultimate' -or $gemini.mcpServers.hammer.command -cne 'node' -or
+    $gemini.mcpServers.hammer.args[0] -cne '${extensionPath}/server/gemini-stdio.cjs') { throw 'Invalid Gemini extension launch configuration.' }
+foreach ($name in 'hammer-setup','hammer-mapping','hammer-map-review','hammer-compile-doctor') {
+    if (!(Test-Path -LiteralPath (Join-Path $repoRoot "skills/$name/SKILL.md"))) { throw 'Missing Gemini skill.' }
+}
+$openaiRoot = Join-Path $repoRoot 'plugins/contextary-hammer-guide'
+$openai = Get-Content (Join-Path $openaiRoot 'plugin.json') -Raw | ConvertFrom-Json
+$ui = $openai.extensions.'com.openai'.interface
+if ($ui.displayName.Length -gt 30 -or $ui.shortDescription.Length -gt 30 -or $ui.longDescription.Length -gt 4000) { throw 'OpenAI listing text exceeds public submission limits.' }
+foreach ($file in Get-ChildItem -LiteralPath $openaiRoot -Recurse -File -Force) {
+    if ($file.Extension -notin '.md','.json','.png' -and $file.Name -ne 'LICENSE') { throw 'Unexpected executable in skills-only OpenAI package.' }
+    if ($file.Name -in 'mcp.json','.mcp.json','hooks.json') { throw 'Skills-only package must not register an executable integration.' }
+}
+if ($openai.extensions.'com.openai'.requires_local_executor) { throw 'The conversational guide must not require local execution.' }
+Write-Host 'Validated Gemini extension and the separate skills-only OpenAI guide.'

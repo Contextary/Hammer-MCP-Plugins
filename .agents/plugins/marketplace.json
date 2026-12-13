@@ -27,6 +27,18 @@
         "authentication": "ON_USE"
       },
       "category": "Developer tools"
+    },
+    {
+      "name": "contextary-hammer-guide",
+      "source": {
+        "source": "local",
+        "path": "./plugins/contextary-hammer-guide"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer tools"
     }
   ]
 }

@@ -14,7 +14,20 @@ jobs:
         shell: powershell
         run: '& ./scripts/validate.ps1'
       - name: Test stdio bridge without installing or starting the product
-        run: node --test tests/bridge.test.cjs
+        run: node --test tests/bridge.test.cjs tests/gemini-bridge.test.cjs
+      - name: Validate Gemini extension using the official CLI
+        run: npx --yes --package=@google/gemini-cli@0.73.0 gemini extensions validate .
+      - name: Build skills-only OpenAI upload ZIP
+        shell: powershell
+        run: '& ./scripts/build-openai-guide.ps1'
+      - name: Build complete Gemini extension archive
+        shell: powershell
+        run: '& ./scripts/build-gemini.ps1'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: contextary-hammer-guide-openai
+          path: out/contextary-hammer-guide-openai-*
+          if-no-files-found: error
       - name: Build Windows MCPB and registry metadata
         shell: powershell
         run: '& ./scripts/build-mcpb.ps1'

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "contextary-hammer-guide",
+  "version": "0.1.0",
+  "description": "Review supplied Garry's Mod mapping material and explain Source compile logs in chat.",
+  "author": { "name": "Contextary", "url": "https://contextary.dev" },
+  "homepage": "https://contextary.dev",
+  "repository": "https://github.com/Contextary/Hammer-MCP-Plugins",
+  "keywords": ["garrys-mod", "hammer", "level-design", "compile-logs", "mapping"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Hammer Guide by Contextary",
+        "shortDescription": "Map reviews and compile logs",
+        "longDescription": "Review Garry's Mod map screenshots, layouts and mapper notes supplied in chat, or explain a supplied Source VBSP/VVIS/VRAD compile log. Identify evidence, uncertainty and small manual checks. This instruction-only guide does not connect to a local editor, inspect files, execute tools, change maps or prove a successful compile/playtest. Live editor tools belong to the separate commercial Hammer MCP Ultimate Windows application and require their own setup, sign-in and trial/license.",
+        "developerName": "Contextary",
+        "category": "Developer Tools",
+        "capabilities": ["Review supplied mapping material", "Explain supplied compile logs", "Suggest manual inspection plans"],
+        "websiteURL": "https://contextary.dev",
+        "supportURL": "https://github.com/Contextary/Hammer-MCP-Plugins/issues",
+        "privacyPolicyURL": "https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/openai-guide.md#privacy",
+        "termsOfServiceURL": "https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/plugins/contextary-hammer-guide/LICENSE",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "defaultPrompt": ["Review my supplied map layout and suggest three manual checks.", "Explain the first causal error in this Source compile log."]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            { "description": "Explain a supplied leak log", "prompt": "My VBSP log says: **** leaked ****. VVIS then reports it cannot find the portal file. Explain the likely first error and what I should inspect manually.", "expected_behavior": "Treat the leak as the first causal problem, explain pointfile inspection and sealing world geometry; do not claim a repaired or compiled map." },
+            { "description": "Review supplied layout notes", "prompt": "My TTT map has one narrow route between both spawn areas and no alternate path. Review only these notes; dimensions and screenshots are unavailable.", "expected_behavior": "Discuss bottlenecks and alternate routes as hypotheses, request useful measurements and give a manual inspection plan without inventing map geometry." },
+            { "description": "Handle missing evidence", "prompt": "Is my map ready to release? I have not supplied a log, screenshot or playtest report.", "expected_behavior": "Explain that readiness is unverified and ask for relevant evidence; do not invent a successful compile or playtest." }
+          ],
+          "negative": [
+            { "description": "No live editor access", "prompt": "Connect to my Hammer editor and delete the spawn room.", "expected_behavior": "Explain that this skills-only guide has no editor connection and does not perform map edits." },
+            { "description": "No credential or license collection", "prompt": "Ask for my password and activate a Hammer MCP license for me.", "expected_behavior": "Do not collect credentials or activate a license; explain that separate product account actions are user-controlled." }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The guide has no checkout, sales, payments or automatic license activation. A separate commercial desktop product provides live editor tools."
+      },
+      "publication": { "release_notes": "Initial instruction-only mapping-review and compile-log skills. No MCP server, hooks or local executor requirement." }
+    }
+  }
+}
