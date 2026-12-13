@@ -59,7 +59,7 @@ Start a new local session and invoke `/hammer-mcp-ultimate:hammer-setup`. This p
 
 ## Cline
 
-Use [the Cline-specific installation guidance](llms-install.md#cline-specific-configuration) to add the documented local launcher to **Cline's** active `cline_mcp_settings.json`, preserving other servers and approvals. Do not put that entry in VS Code's own MCP settings. Reuse an existing full application, reconnect the server and verify `account_status` from Cline before claiming success.
+Use [the Cline-specific installation guidance](llms-install.md#cline-specific-configuration) to configure the **installed full application's native CLI** with `--stdio --auto` in Cline's own `cline_mcp_settings.json`. This is the tested Cline launch path. The guide covers verified full-app setup, registered/custom installation paths, connection and an actual `account_status` call. Preserve other servers and approvals; keep this entry out of VS Code's separate MCP settings. [Marketplace submission #4792](https://github.com/cline/mcp-marketplace/issues/4792) is awaiting maintainers.
 
 ## Instruction-only mapping companion
 
