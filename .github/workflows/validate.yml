@@ -22,6 +22,7 @@ jobs:
         shell: powershell
         run: |
           $bundle = Get-ChildItem out -Filter '*.mcpb' | Select-Object -First 1
-          Expand-Archive -LiteralPath $bundle.FullName -DestinationPath out/mcpb-validation
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          [IO.Compression.ZipFile]::ExtractToDirectory($bundle.FullName, (Join-Path (Get-Location).Path 'out/mcpb-validation'))
           npm exec --yes --package=@anthropic-ai/mcpb@2.1.2 -- mcpb validate out/mcpb-validation/manifest.json
           if ($LASTEXITCODE -ne 0) { throw 'Packaged MCPB validation failed' }
