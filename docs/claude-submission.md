@@ -1,6 +1,6 @@
 # Claude directory submission packet
 
-**Current outcome, 2026-12-13:** the instruction-only **Hammer Mapping Guide by Contextary v0.1.4** (`52c2399`) is **approved, not published**. The portal explicitly offers publication. The full local MCP integration below is a different package and still requires a Verified organization.
+**Current outcome, 2026-12-13:** the instruction-only [**Hammer Mapping Guide by Contextary v0.1.4**](https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory) (`52c2399`) is **published**. The portal reports it live, and its public Directory page shows the Add button, both skills and version v0.1.4. The full local MCP integration below is a different package and still requires a Verified organization.
 
 **Plugin:** Hammer MCP Ultimate
 
@@ -34,4 +34,4 @@ The first security scan passed, but the automatic directory policy check refused
 
 The portal fetched v0.1.1 at `e80d293`, marked the earlier naming finding fixed and passed the security scan. Its directory policy check then refused the optional image with "Images or fonts that can't be checked". Version 0.1.2 removes the optional PNG and its portable-manifest references; the companion now contains only text files. The full MCP integration and Cline submission logo are separate and unchanged. Directory acceptance still requires a successful policy result.
 
-Subsequent policy checks flagged installation wording and web addresses. Version 0.1.3 removed installation guidance and desktop-only dependency listings from the companion, retaining its two skills and the required MIT/copyright notices. Version 0.1.4 also removed optional manifest URLs. The portal then approved v0.1.4 at `52c2399`; nothing has been published. An appeal was drafted but not sent because approval resolved the refusal. Instructions and product links remain in the parent marketplace README, outside the instruction-only package.
+Subsequent policy checks flagged installation wording and web addresses. Version 0.1.3 removed installation guidance and desktop-only dependency listings from the companion, retaining its two skills and the required MIT/copyright notices. Version 0.1.4 also removed optional manifest URLs. The portal then approved v0.1.4 at `52c2399`, and the version was subsequently published. An appeal was drafted but not sent because approval resolved the refusal. Instructions and product links remain in the parent marketplace README, outside the instruction-only package.

@@ -15,7 +15,7 @@ This is the public distribution repository for Contextary's plugin packages, mar
   <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/llms-install.md#cline-specific-configuration"><img src="https://img.shields.io/badge/Cline-setup%20tested-22c55e" alt="Cline setup tested"></a>
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Contextary%2Fhammer-mcp-ultimate"><img src="https://img.shields.io/badge/MCP%20Registry-active-22c55e" alt="Official MCP Registry active"></a>
   <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md"><img src="https://img.shields.io/badge/MCPB-Windows%20bundle-0078d6" alt="Windows MCPB desktop bundle"></a>
-  <a href="https://github.com/Contextary/Hammer-MCP-Plugins#instruction-only-mapping-companion"><img src="https://img.shields.io/badge/Claude%20skills-approved%2C%20not%20published-eab308" alt="Claude skills guide approved, not published"></a>
+  <a href="https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory"><img src="https://img.shields.io/badge/Claude%20skills-published-22c55e" alt="Claude skills guide published"></a>
   <a href="https://github.com/cline/mcp-marketplace/issues/4792"><img src="https://img.shields.io/badge/Cline%20Marketplace-submitted-eab308" alt="Cline Marketplace submission pending"></a>
 </p>
 
@@ -30,7 +30,7 @@ This is the public distribution repository for Contextary's plugin packages, mar
 | **Claude Code** | Local MCP tools, setup skill, mapping reviews and compile guidance. | [Install the repository plugin](https://github.com/Contextary/Hammer-MCP-Plugins#install-with-claude-code). The full MCP plugin is not listed in Claude's curated directory. |
 | **Cline** | Native stdio connection to the full app; agent-guided setup and a real `account_status` call tested. | [Cline setup](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/llms-install.md#cline-specific-configuration) · [Marketplace submission #4792](https://github.com/cline/mcp-marketplace/issues/4792), awaiting maintainers. |
 | **Claude Desktop / compatible MCPB hosts** | Packaged Node stdio bridge and setup helpers; connects to the already-installed full Windows app. | [Windows MCPB instructions](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md) · [Download v0.3.0](https://github.com/Contextary/Hammer-MCP-Plugins/releases/tag/v0.3.0). |
-| **Hammer Mapping Guide by Contextary** | Two instruction-only skills: review supplied mapping material and explain supplied compile logs. No live editor access. | [Use the guide from the repository marketplace](https://github.com/Contextary/Hammer-MCP-Plugins#instruction-only-mapping-companion). Claude directory **v0.1.4 approved; publication pending**. |
+| **Hammer Mapping Guide by Contextary** | Two instruction-only skills: review supplied mapping material and explain supplied compile logs. No live editor access. | [Install from the Claude Directory](https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory) · [Repository marketplace](https://github.com/Contextary/Hammer-MCP-Plugins#instruction-only-mapping-companion). **v0.1.4 live**. |
 | **Cursor · VS Code / Copilot · Windsurf · OpenCode** | Direct MCP tool access through app-generated local HTTP configuration. Plugin skills are a separate package. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
 | **Gemini CLI · Antigravity** | App-provided local HTTP configuration for direct MCP tools. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
 | **Other local MCP clients** | Standard stdio or authenticated Streamable HTTP; use the installed server and app-generated settings. | [Connection guide](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/INSTALL.md). |
@@ -64,6 +64,8 @@ Use [the Cline-specific installation guidance](llms-install.md#cline-specific-co
 ## Instruction-only mapping companion
 
 **Hammer Mapping Guide by Contextary** is a separate skills-only plugin for reviewing mapping material and compile logs supplied in chat. It does not install or connect the local editor tools. Install `hammer-mapping-guide@contextary-hammer` from this repository marketplace; see its [README](plugins/hammer-mapping-guide/README.md). Curated-directory review is separate from repository availability.
+
+**Now live:** [Hammer Mapping Guide by Contextary in the Claude Directory](https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory), version **0.1.4**. You can add the skills there, or use the repository commands below.
 
 ```powershell
 claude plugin marketplace add Contextary/Hammer-MCP-Plugins
@@ -102,7 +104,7 @@ The [Windows MCPB release asset](https://github.com/Contextary/Hammer-MCP-Plugin
 - The plugin uses the installed CLI over stdio. The app also offers authenticated HTTP configuration for supported clients.
 - Cloud/web/mobile execution cannot launch or access your local editor through this package. Opening a cloud chat in a desktop app does not make it local.
 
-The full MCP plugin is available through these **repository marketplaces**, separately from curated-directory review. The instruction-only Claude guide v0.1.4 is approved but not published; the full local MCP plugin still requires a Verified organization for Claude directory submission. The Windows MCPB is published in the official MCP Registry as `io.github.Contextary/hammer-mcp-ultimate`. See [directory information](docs/directory-listing.md) for precise submission status.
+The full MCP plugin is available through these **repository marketplaces**, separately from curated-directory review. The [instruction-only Claude guide v0.1.4](https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory) is published in the Claude Directory; the full local MCP plugin still requires a Verified organization for Claude directory submission. The Windows MCPB is published in the official MCP Registry as `io.github.Contextary/hammer-mcp-ultimate`. See [directory information](docs/directory-listing.md) for precise submission status.
 
 ## Downloads and verification
 
