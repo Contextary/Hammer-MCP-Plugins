@@ -26,4 +26,4 @@ The guide operates on material the user chooses to supply in chat. It does not c
 
 Support: [repository issues](https://github.com/Contextary/Hammer-MCP-Plugins/issues). Terms: the packaged [LICENSE](../plugins/contextary-hammer-guide/LICENSE) and [third-party notices](../plugins/contextary-hammer-guide/THIRD-PARTY-NOTICES.md).
 
-Current status: package prepared for submission; no public OpenAI Directory listing is claimed. [Official skills-only conversion and submission guide](https://developers.openai.com/plugins/guides/submit-claude-plugin).
+Current status: package prepared for submission. The signed-in OpenAI portal explicitly blocked creation/upload with "You need a verified developer identity before you can create or upload a plugin." The owner must complete the appropriate individual or business verification before the ZIP can be uploaded. No upload draft or public OpenAI Directory listing is claimed. [Official skills-only conversion and submission guide](https://developers.openai.com/plugins/guides/submit-claude-plugin).
