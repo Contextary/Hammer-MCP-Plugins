@@ -1,7 +1,6 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hammer-mapping-guide",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Review Garry's Mod mapping information and explain Source compile logs supplied in chat.",
   "author": { "name": "Contextary", "url": "https://contextary.dev" },
   "homepage": "https://contextary.dev",

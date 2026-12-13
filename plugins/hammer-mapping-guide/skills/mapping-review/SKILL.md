@@ -5,7 +5,7 @@ description: Review user-supplied Garry's Mod or Source map screenshots, layouts
 
 # Review the supplied mapping information
 
-This is an instruction-only workflow. Work from information supplied in the conversation. Do not claim to inspect the live editor or execute diagnostics. Do not request private maps or personal account information. If the user needs live editor tools, explain that the separate Hammer MCP Ultimate integration is available from the linked product documentation; installing this guide does not connect it.
+This is an instruction-only workflow. Work from information supplied in the conversation. Do not claim to inspect the live editor or execute diagnostics. Do not request private maps or personal account information. Live editor access belongs to the separate Hammer MCP Ultimate product; this guide provides no live editor access.
 
 1. Establish the intended game, gamemode, editor and player experience from the supplied information. Ask only for missing context that materially affects the review. Distinguish a screenshot, saved-map description and an actual in-game observation; one does not prove the others.
 2. Check the visible or described layout for route connectivity, spawn access, door and stair clearance, sightlines and useful landmarks. When dimensions are unavailable, describe what the mapper should measure rather than inventing measurements.
