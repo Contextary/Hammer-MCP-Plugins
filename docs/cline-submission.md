@@ -1,5 +1,7 @@
 # Cline Marketplace submission packet
 
+Submitted 2026-12-13: [cline/mcp-marketplace#4792](https://github.com/cline/mcp-marketplace/issues/4792). Awaiting marketplace maintainers; no acceptance or listing is claimed. The issue is open. The repository does not currently expose the template's `server-submission` label to contributors, so no label was applied; no maintainer permissions were assumed.
+
 ## GitHub Repository URL
 
 https://github.com/Contextary/Hammer-MCP-Plugins

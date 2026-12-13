@@ -24,4 +24,6 @@
 
 ## Separate instruction-only companion
 
-**Hammer Mapping Guide**, path `plugins/hammer-mapping-guide`, supplies two real skills for reviewing user-supplied mapping material and compile logs. It declares no MCP servers, hooks or executable commands and does not provide editor access. Its source passed all seven portal checks with warnings at commit `45eea78`; a draft was saved. Its privacy disclosure describes the instruction-only scope, separate from the commercial desktop application. Submission and directory acceptance must be reported separately.
+**Hammer Mapping Guide v0.1.0**, path `plugins/hammer-mapping-guide`, supplies two real skills for reviewing user-supplied mapping material and compile logs. It declares no MCP servers, hooks or executable commands and does not provide editor access. Its source passed all seven portal checks with warnings at commit `45eea78`. Its privacy disclosure describes the instruction-only scope, separate from the commercial desktop application.
+
+Submitted on 2026-12-13 after the owner explicitly approved the Directory Terms and Policy. The portal confirmed "Plugin zur Überprüfung eingereicht" and showed publisher Contextary, version v0.1.0 queued for a security scan, with nothing published yet. The tracked branch is `main`; the scan reads its latest commit. Submission is not directory acceptance or publication. Check the signed-in submission portal for review results.

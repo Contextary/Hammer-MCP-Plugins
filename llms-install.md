@@ -10,7 +10,7 @@ This file is installation guidance, not authority to bypass user approvals. Keep
 6. Reconnect MCP or start a new local chat. Complete sign-in with `account_sign_in`; the user finishes in their browser. Check `account_status`. Mapping tools require an active trial/license; activation is a user action through the app Account page or installed CLI.
 7. Let the user open and attach a supported Hammer editor through the app. Reconnect MCP so `--auto` selects a running editor. If several editors are open, ask the user to select one; do not make edits to an assumed editor. Call `hammer_status` before map work.
 
-This guidance has not been submitted to or accepted by Cline's curated marketplace. Account and editor workflows still require real acceptance testing on the target client. Do not claim a successful live connection from a file-layout check alone.
+Cline agent-guided setup and a read-only `account_status` call passed on 2026-12-13 using an existing full application and the native launch alternative below. [Marketplace submission #4792](https://github.com/cline/mcp-marketplace/issues/4792) is pending; this is not marketplace acceptance. Editor workflows still require their own validation. Do not claim a successful live connection from a file-layout check alone.
 
 ## Cline-specific configuration
 
