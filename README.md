@@ -32,7 +32,7 @@ Use [the Cline-specific installation guidance](llms-install.md#cline-specific-co
 
 ## Instruction-only mapping companion
 
-**Hammer Mapping Guide** is a separate skills-only plugin for reviewing mapping material and compile logs supplied in chat. It does not install or connect the local editor tools. Install `hammer-mapping-guide@contextary-hammer` from this repository marketplace; see its [README](plugins/hammer-mapping-guide/README.md). Curated-directory review is separate from repository availability.
+**Hammer Mapping Guide by Contextary** is a separate skills-only plugin for reviewing mapping material and compile logs supplied in chat. It does not install or connect the local editor tools. Install `hammer-mapping-guide@contextary-hammer` from this repository marketplace; see its [README](plugins/hammer-mapping-guide/README.md). Curated-directory review is separate from repository availability.
 
 ## What setup does
 

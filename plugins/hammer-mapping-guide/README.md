@@ -1,4 +1,4 @@
-# Hammer Mapping Guide
+# Hammer Mapping Guide by Contextary
 
 An instruction-only plugin from Contextary for discussing Garry's Mod maps and Source compile logs supplied in chat.
 

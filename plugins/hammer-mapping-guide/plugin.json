@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hammer-mapping-guide",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Review Garry's Mod mapping information and explain Source compile logs supplied in chat.",
   "author": { "name": "Contextary", "url": "https://contextary.dev" },
   "homepage": "https://contextary.dev",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Hammer Mapping Guide",
+        "displayName": "Hammer Mapping Guide by Contextary",
         "shortDescription": "Mapping reviews and Source compile-log guidance",
         "logo": "./.claude-plugin/icon.png",
         "composerIcon": "./.claude-plugin/icon.png"
