@@ -1,0 +1,6 @@
+/out/
+*.log
+.env
+*.pfx
+*.key
+Thumbs.db

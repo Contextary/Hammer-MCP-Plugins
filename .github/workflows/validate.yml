@@ -1,0 +1,12 @@
+name: validate-distribution
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Validate distribution without installation
+        shell: powershell
+        run: '& ./scripts/validate.ps1'

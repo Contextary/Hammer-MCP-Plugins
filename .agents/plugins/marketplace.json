@@ -1,0 +1,20 @@
+{
+    "name":  "contextary-hammer",
+    "interface":  {
+                      "displayName":  "Contextary Hammer MCP"
+                  },
+    "plugins":  [
+                    {
+                        "name":  "hammer-mcp-ultimate",
+                        "source":  {
+                                       "source":  "local",
+                                       "path":  "./plugins/hammer-mcp-ultimate"
+                                   },
+                        "policy":  {
+                                       "installation":  "AVAILABLE",
+                                       "authentication":  "ON_USE"
+                                   },
+                        "category":  "Developer tools"
+                    }
+                ]
+}

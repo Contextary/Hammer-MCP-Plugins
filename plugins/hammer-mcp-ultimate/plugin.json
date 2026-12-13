@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hammer-mcp-ultimate",
+  "version": "0.2.0",
+  "description": "Build and inspect Garry's Mod maps in the local Windows Hammer editor.",
+  "author": { "name": "Contextary", "url": "https://contextary.dev" },
+  "homepage": "https://contextary.dev",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "onboardingSkill": "./skills/hammer-setup/SKILL.md",
+      "interface": {
+        "displayName": "Hammer MCP Ultimate",
+        "shortDescription": "Map with Hammer and Hammer++ on Windows",
+        "developerName": "Contextary",
+        "category": "Developer tools",
+        "capabilities": ["Read", "Write"],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "longDescription": "Inspect maps, diagnose compile problems and make controlled edits in Garry's Mod Hammer and Hammer++ on Windows. Includes full-app setup and practical mapping workflows. Requires a local executor and an active Hammer MCP Ultimate trial or license.",
+        "defaultPrompt": [
+          "Review my open map for leaks, blocked routes and missing content without changing it.",
+          "Explain my latest compile errors and suggest the smallest fixes."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hammer": {
+      "command": "powershell.exe",
+      "args": ["-NoLogo", "-NoProfile", "-NonInteractive", "-File", "${CLAUDE_PLUGIN_ROOT}/scripts/start-hammer.ps1"]
+    }
+  }
+}
