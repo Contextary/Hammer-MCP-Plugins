@@ -7,7 +7,7 @@ It includes two skills:
 - **mapping-review:** turn supplied screenshots, layouts and mapper notes into an evidence-based review and a short manual inspection plan.
 - **compile-log-guide:** explain the first causal failure in a supplied VBSP, VVIS or VRAD log and propose the smallest next inspection or repair.
 
-This package contains only instructions, metadata, its logo and legal notices. It does not register an MCP server, run scripts, install software, access local credentials, inspect a live editor or edit maps. It can discuss the material you supply in a chat without a local executor. Its explanations are not a successful map check or playtest.
+This package contains only instructions, metadata and legal notices. It does not register an MCP server, run scripts, install software, access local credentials, inspect a live editor or edit maps. It can discuss the material you supply in a chat without a local executor. Its explanations are not a successful map check or playtest.
 
 ## Install from the repository marketplace
 

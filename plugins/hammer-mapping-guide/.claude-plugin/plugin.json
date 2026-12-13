@@ -1,7 +1,7 @@
 {
   "name": "hammer-mapping-guide",
   "displayName": "Hammer Mapping Guide by Contextary",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Review Garry's Mod mapping information and explain Source compile logs supplied in chat. Instruction-only companion to Hammer MCP Ultimate.",
   "author": { "name": "Contextary", "url": "https://contextary.dev" },
   "homepage": "https://contextary.dev",

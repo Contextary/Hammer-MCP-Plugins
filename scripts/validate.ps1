@@ -27,7 +27,7 @@ $guideRoot = Join-Path $repoRoot 'plugins/hammer-mapping-guide'
 $guide = Get-Content (Join-Path $guideRoot '.claude-plugin/plugin.json') -Raw | ConvertFrom-Json
 if ($guide.name -cne 'hammer-mapping-guide') { throw 'Unexpected companion identity.' }
 foreach ($file in Get-ChildItem -LiteralPath $guideRoot -Recurse -File -Force) {
-    if ($file.Extension -notin '.md', '.json', '.png' -and $file.Name -ne 'LICENSE') { throw 'Instruction-only guide contains an executable or unexpected file.' }
+    if ($file.Extension -notin '.md', '.json' -and $file.Name -ne 'LICENSE') { throw 'Instruction-only guide contains a binary or unexpected file.' }
     if ($file.Name -in '.mcp.json','mcp.json','hooks.json') { throw 'Instruction-only guide must not register executable integrations.' }
 }
 if ($guide.PSObject.Properties.Name -contains 'mcpServers' -or $guide.PSObject.Properties.Name -contains 'hooks') { throw 'Instruction-only guide must not declare servers/hooks.' }
