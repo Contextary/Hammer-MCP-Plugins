@@ -1,5 +1,7 @@
 # Hammer MCP Ultimate plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-contextary-hammer-mcp-plugins-65a207e1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-contextary-hammer-mcp-plugins-65a207e1)
+
 Use an AI assistant to inspect and edit Garry's Mod maps in Hammer and Hammer++ on your Windows PC. Includes setup, mapping guidance, a read-only map review workflow and compile diagnosis.
 
 Requires a local Windows executor, a supported Hammer editor and an active Hammer MCP Ultimate trial or license. This is commercial software from Contextary; it is not affiliated with Valve, OpenAI or Anthropic.

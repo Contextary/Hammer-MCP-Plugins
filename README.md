@@ -21,6 +21,8 @@ This is the public distribution repository for Contextary's plugin packages, mar
   <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/openai-guide.md"><img src="https://img.shields.io/badge/OpenAI%20guide-package%20ready-eab308" alt="OpenAI skills guide package ready, not directory approved"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-contextary-hammer-mcp-plugins-65a207e1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-contextary-hammer-mcp-plugins-65a207e1)
+
 ## Integrations & marketplaces
 
 **New directory submissions:** MCPServers.org and MCPSERVER.CC have confirmed receipt for review under **Contextary**. Cline remains awaiting maintainers. These are pending submissions; public listing links will be added after approval. [Directory status and next steps](docs/community-submissions.md).
