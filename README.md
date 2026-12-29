@@ -132,10 +132,10 @@ The full MCP plugin is available through these **repository marketplaces**, sepa
 Each plugin release provides a standalone plugin ZIP, an extract-and-use marketplace ZIP, a press kit and a `SHA256SUMS.txt` file. Download through this repository's HTTPS [release page](https://github.com/Contextary/Hammer-MCP-Plugins/releases), then compare the archive's SHA-256 with the published checksum before extracting it:
 
 ```powershell
-Get-FileHash .\hammer-mcp-ultimate-plugin-v0.3.0-marketplace.zip -Algorithm SHA256
+Get-FileHash .\hammer-mcp-ultimate-plugin-v0.4.0-marketplace.zip -Algorithm SHA256
 ```
 
-Plugin versions are independent of Windows application versions. Plugin v0.3.0 does not mean the desktop app is v0.3.0.
+Plugin versions are independent of Windows application versions. Plugin v0.4.0 does not mean the desktop app is v0.4.0. The guides in plugin v0.4.0 describe the tools of app version 1.6.0 or newer; with an older app, update it first.
 
 ## Feedback and licensing
 

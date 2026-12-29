@@ -11,10 +11,11 @@ engine (code or compiler limit), valve (guidance), convention (what this server 
 
 ## Loop
 
-1. `hammer_status`, then `map_summary` / `list_entities` for an existing map; `vmf_new` for a new one.
-2. Many ops per `map_edit` call, each batch tagged; `dryRun` big ones; reload.
-3. Look: `set_camera` / `orbit_camera` at eye height (64 above floor) and from above. Judge by looking, not by numbers only.
-4. `map_check` (leaks + lint), `map_clearance` on corridors, doors and stairs, then fix and look again.
+1. `hammer_status`, then `map_summary` / `map_objects` for an existing map; `vmf_new` for a new one.
+2. Many ops per `map_edit` call, each batch tagged; `dryRun` big ones; reload. Houses: op `building` (with `roof`, `window`, `trim`, `stairwell` for your own walls); doorways: op `opening`; one model for another: op `swap_model`; pick objects with `where`. All ops in full: topic map-edit-ops.
+3. Look: `map_tour` shows the saved map at eye height in one call, `render_vmf_view` any place closer, both without Hammer;
+   `set_camera` / `orbit_camera` show the open map in Hammer++. Fix the worst thing you see and look again.
+4. `map_check` (leaks, brushes, textures, entity names, missing files, models, light, reach), `map_clearance` on corridors, doors and stairs, then fix and look again.
 5. Compile only on the saved map and only after asking the user: `run_compile`, then `compile_log` and `map_report`.
    Done = overall pass plus a look in game.
 
@@ -41,18 +42,19 @@ engine (code or compiler limit), valve (guidance), convention (what this server 
 
 - Displacements: power 3 default, four-sided base, sewn edges, nodraw backing (they seal nothing).
 - Outputs: `target,Input,param,delay,times` (-1 = always); never a double quote inside a value; check names with `fgd_class`.
-- Limits: 8192 brushes, 65536 sides/planes, 8192 entities at compile time; run-time edicts are another number (measure).
-- prop_static is the cheapest, not free; func_detail does not fix T-junction overflow (group decoration into func_brush).
+- Real maps stop at 65536 vertices or 65536 T-junction indices, not at brushes (65535). `map_limits` measures them with vbsp on
+  a copy; `tryFixes=true` finds the smallest fix that works on this map. Edicts at run time: 8192 in Garry's Mod.
+- prop_static is the cheapest, not free; func_detail lowers vertices but can add T-junction indices (vbsp `-noTJuncsDetail` cures that).
 
 ## Content and GMod (materials-and-packing, gmod-specifics)
 
 - Never invent paths: `theme_assets`, `find_assets`, `model_info`; look with `texture_sheet` / `model_sheet`.
-- Purple/black checker = content not mounted or not packed: `check_assets`, then mount or `pack_bsp` (dry-run first, ask).
+- Purple/black checker = content not mounted or not packed: `map_check` names the file, then mount or `pack_bsp` (dry-run first, ask).
 - Base game is never packed; mounted content only if the user turned Pack on.
 - Spawns and doors depend on the gamemode; DarkRP jobs spawn through Lua. `.nav` is never compiler-made.
 
 ## Habits
 
 - Say where a number comes from. Not sure of it: measure it or say so.
-- Small reversible steps; every write keeps a backup in the map's History folder.
+- Small reversible steps; every write keeps a backup in the map's History folder; `map_history` shows what changed and restores one.
 - Do not claim "done" without `map_report` and a look.

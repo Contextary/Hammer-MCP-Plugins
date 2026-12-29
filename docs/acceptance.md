@@ -1,5 +1,15 @@
 # Distribution acceptance checks
 
+## Plugin v0.4.0
+
+Checked 2026-12-29. The mapping, map review and compile guides now describe app version 1.6.0. Scripts, launcher and bridge are unchanged from v0.3.0.
+
+- Every tool named in the guides exists in the tool list of app version 1.6.0.
+- Distribution validation, setup, launcher, archive and Node bridge tests passed.
+- Not repeated: the live MCPB check against an installed full application. The official MCP Registry entry stays at v0.3.0.
+
+## Plugin v0.3.0
+
 Checked 2026-12-13 for plugin/MCPB v0.3.0.
 
 - Official MCPB CLI 2.1.2: schema and packaged icon validation passed on the unpacked release candidate.

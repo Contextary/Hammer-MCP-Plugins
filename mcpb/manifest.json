@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "hammer-mcp-ultimate",
   "display_name": "Hammer MCP Ultimate",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Local Windows tools for Garry's Mod Hammer and Hammer++ map inspection and controlled editing.",
   "long_description": "Connects to the full Hammer MCP Ultimate application installed on this Windows PC. Install the full application first using the bundled scripts/setup.ps1 helper or the official Windows installer, then enable this bundle. Setup verifies the installer and preserves sign-in and licensing. An active trial or license is required for mapping tools. This bundle never silently installs or upgrades software on a tool connection. It does not expose a hosted endpoint or connect cloud chats to localhost.",
   "author": { "name": "Contextary", "url": "https://contextary.dev" },
